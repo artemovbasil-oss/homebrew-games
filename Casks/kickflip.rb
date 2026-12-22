@@ -7,7 +7,7 @@ cask "kickflip" do
   desc "Action runner starring a skateboarding crocodile"
   homepage "https://github.com/artemovbasil-oss/homebrew-games/"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Kickflip.app"
 end
