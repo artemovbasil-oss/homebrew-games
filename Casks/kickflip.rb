@@ -1,6 +1,6 @@
 cask "kickflip" do
-  version "1.0.0,379"
-  sha256 "66cd8c109e8f561622d75a8d4049a14e7ee934153cedaeffb5370e0071dd21f1"
+  version "1.0.2,392"
+  sha256 "b94831665846692b4315c0e40dc3d1dde9f08ad5b45ded7202a1a7ad2d30c671"
 
   url "https://github.com/artemovbasil-oss/homebrew-games/releases/download/kickflip-#{version.csv.second}/Kickflip-Mac-#{version.csv.second}.zip"
   name "Kickflip"

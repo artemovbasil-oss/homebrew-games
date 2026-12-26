@@ -1,9 +1,9 @@
 class KickflipSource < Formula
   desc "Action runner starring a skateboarding crocodile"
   homepage "https://github.com/artemovbasil-oss/homebrew-games/"
-  url "https://github.com/artemovbasil-oss/homebrew-games/releases/download/kickflip-379/Kickflip-Source-379.tar.gz"
-  version "1.0.0.379"
-  sha256 "88fab7f3b0aff5558dac7c2dab5baefa1160ecdcdd1a5e099b16032f1dcc9ef9"
+  url "https://github.com/artemovbasil-oss/homebrew-games/releases/download/kickflip-392/Kickflip-Source-392.tar.gz"
+  version "1.0.2.392"
+  sha256 "79c04cd1dd3ef3fb1f615b637191246807affe125079f01fc12a52ca70bdff99"
 
   depends_on macos: :sonoma
 
@@ -40,6 +40,6 @@ class KickflipSource < Formula
     assert_path_exists app/"Contents/Resources/Kickflip/runner.html"
     assert_predicate app/"Contents/MacOS/Kickflip", :executable?
     system "/usr/bin/codesign", "--verify", "--deep", "--strict", app
-    assert_equal "379", shell_output("/usr/bin/plutil -extract CFBundleVersion raw '#{app}/Contents/Info.plist'").strip
+    assert_equal "392", shell_output("/usr/bin/plutil -extract CFBundleVersion raw '#{app}/Contents/Info.plist'").strip
   end
 end
